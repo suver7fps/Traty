@@ -1,0 +1,9 @@
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+.kotlin/
+.DS_Store
+# личная история трат — не публикуется
+app/src/main/assets/seed.json

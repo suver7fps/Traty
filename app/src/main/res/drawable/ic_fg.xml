@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Монета ребром (вариант 1c). Локальные координаты: центр 0,0, масштаб 0.545 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <group android:translateX="54" android:translateY="54" android:scaleX="0.545" android:scaleY="0.545">
+        <path android:fillColor="#8CCBA2" android:pathData="M-8,-42 L8,-42 A16,42 0 0 1 8,42 L-8,42 Z" />
+        <path android:strokeColor="#4E9E6E" android:strokeWidth="2.5"
+            android:pathData="M1.4,-34 H17.4 M4.9,-25 H20.9 M6.9,-15 H22.9 M7.9,-5 H23.9 M7.9,5 H23.9 M6.9,15 H22.9 M4.9,25 H20.9 M1.4,34 H17.4" />
+        <path android:fillColor="#FFFFFF" android:pathData="M-24,0 A16,42 0 1 0 8,0 A16,42 0 1 0 -24,0 Z" />
+        <path android:strokeColor="#B7DCC4" android:strokeWidth="4"
+            android:pathData="M-18.5,0 A10.5,30 0 1 0 2.5,0 A10.5,30 0 1 0 -18.5,0 Z" />
+    </group>
+</vector>
